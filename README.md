@@ -10,6 +10,7 @@ Galactic Trail is a text-based adventure game where the player commands a spaces
 
 ## Screenshot
 
+<img width="656" height="491" alt="image" src="https://github.com/user-attachments/assets/1439b62c-6457-4cd6-86c3-b8eadd57c235" />
 
 
 
